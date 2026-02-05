@@ -1,0 +1,23 @@
+import React from 'react'
+import ClipLoader from 'react-spinners/ClipLoader';
+
+const override = {
+  display: 'block',
+  margin: '200px auto'
+};
+
+
+const Spinner = ({loading}) => {
+  return (
+    
+      <ClipLoader
+        color="#4338ca"
+        cssOverride={override}
+        loading={loading}
+        size={150}
+      />
+    
+  )
+}
+
+export default Spinner
